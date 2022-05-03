@@ -3,6 +3,7 @@ wordpress plugin updated hook
 - https://stackoverflow.com/questions/24187990/plugin-update-hook
 - https://developer.wordpress.org/reference/hooks/upgrader_process_complete/
 
+- https://developer.wordpress.org/reference/functions/load_textdomain/
 - https://developer.wordpress.org/reference/functions/load_plugin_textdomain/
 
 - https://developer.wordpress.org/cli/commands/language/core/install/
